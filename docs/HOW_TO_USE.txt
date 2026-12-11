@@ -1,0 +1,6 @@
+MantOS WaveConvert - How to Use
+
+1. Confirm FFmpeg is available (green status bar, or place ffmpeg.exe next to MantOS - WaveConvert.exe).
+2. Click Browse Files to select audio files (MP3, OGG, FLAC, AAC, M4A, WMA, WAV).
+3. Click Change next to Output if needed (defaults to Music\MantOS WaveConvert).
+4. Click Convert to WAV.
